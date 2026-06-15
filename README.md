@@ -21,7 +21,7 @@
 | <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git) | Mobile app to control and monitor VPS remotely via RESTful API. | Flutter, Dart, Node.js |
 | <img src="https://api.iconify.design/lucide:chrome.svg?color=white" width="16" /> [**FbReelSpeed**](https://github.com/NewbieMt/FbReelSpeed.git)   | Lightweight userscript to speed up Facebook Reels playback.     | JavaScript, CSS        |
 
-## <img src="https://api.iconify.design/lucide:bar-chart-2.svg?color=white" width="25" /> GitHub Stats & Trophies
+## <img src="https://api.iconify.design/lucide:bar-chart-2.svg?color=white" width="25" /> GitHub Stats
 
 <p align="center">
   <a href="https://github.com/NewbieMt">
@@ -29,9 +29,7 @@
   </a>
   <img src="https://streak-stats.demolab.com/?user=NewbieMt&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="NewbieMt's GitHub Streak" width="49%" />
 </p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=NewbieMt&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Mai Anh Tuấn's GitHub Trophies" />
-</p>
+
 <p align="center">
   <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
 </p>
