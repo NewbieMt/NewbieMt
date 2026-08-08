@@ -19,7 +19,6 @@
 | Project                                                                                                                                           | Description                                                     | Tech Stack             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------- |
 | <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git) | Mobile app to control and monitor VPS remotely via RESTful API. | Flutter, Dart, Node.js |
-| <img src="https://api.iconify.design/lucide:chrome.svg?color=white" width="16" /> [**FbReelSpeed**](https://github.com/NewbieMt/FbReelSpeed.git)   | Lightweight userscript to speed up Facebook Reels playback.     | JavaScript, CSS        |
 
 ## <img src="https://api.iconify.design/lucide:bar-chart-2.svg?color=white" width="25" /> GitHub Stats
 
