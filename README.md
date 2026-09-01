@@ -82,9 +82,6 @@
   </a>
 </p>
 
-![Top language](https://stats.pphat.top/languages?username=NewbieMt)
-<br/>
-
 ## <img src="https://api.iconify.design/lucide:link.svg?color=white" width="25" /> Connect with Me
 
 <p align="center">
