@@ -20,19 +20,6 @@
 | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------- |
 | <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git) | Mobile app to control and monitor VPS remotely via RESTful API. | Flutter, Dart, Node.js |
 
-## <img src="https://api.iconify.design/lucide:bar-chart-2.svg?color=white" width="25" /> GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/NewbieMt">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=NewbieMt&cache_seconds=7200&layout=compact&theme=tokyonight&border_radius=10" alt="NewbieMt's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=NewbieMt&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="NewbieMt's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
-</p>
-
 ## <img src="https://api.iconify.design/lucide:wrench.svg?color=white" width="25" /> Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
