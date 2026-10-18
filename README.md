@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=NewbieMt">
-    <img src="https://komarev.com/ghpvc/?username=NewbieMt&label=Profile%20views&color=00FFFF&style=flat-square" alt="NewbieMt's profile views" />
   </a>
 </p>
 
