@@ -15,10 +15,10 @@
 
 ## <img src="https://api.iconify.design/lucide:briefcase.svg?color=white" width="25" /> Featured Projects
 
-| Project                                                                                                                                           | Description                                                     | Tech Stack             |
-| ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | ---------------------- |
-| <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git) | Mobile app to control and monitor VPS remotely via RESTful API. | Flutter, Dart, Node.js |
-
+| Project                                                                                                                                                                     | Description                                                                                         | Tech Stack                 |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | -------------------------- |
+| <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git)                          | Mobile app to control and monitor VPS remotely via RESTful API.                                     | Flutter, Dart, Node.js     |
+| <img src="https://api.iconify.design/lucide:shield-alert.svg?color=white" width="16" /> [**ANM PHP Lab**](https://github.com/NewbieMt/php2shell-header-amplification-poc)   | Dockerized Apache + PHP 8.5.11 security research lab and header amplification PoC with GDB tooling. | Python, Docker, PHP, GDB   |
 ## <img src="https://api.iconify.design/lucide:wrench.svg?color=white" width="25" /> Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
@@ -29,6 +29,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="40" />&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="Ruby" width="40" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" />
 </p>
 
 <h3 align="center">Frontend & Frameworks</h3>
