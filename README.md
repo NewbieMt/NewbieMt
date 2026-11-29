@@ -18,7 +18,7 @@
 | Project                                                                                                                                                                     | Description                                                                                         | Tech Stack                 |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | -------------------------- |
 | <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git)                          | Mobile app to control and monitor VPS remotely via RESTful API.                                     | Flutter, Dart, Node.js     |
-| <img src="https://api.iconify.design/lucide:shield-alert.svg?color=white" width="16" /> [**ANM PHP Lab**](https://github.com/NewbieMt/php2shell-header-amplification-poc)   | Dockerized Apache + PHP 8.5.11 security research lab and header amplification PoC with GDB tooling. | Python, Docker, PHP, GDB   |
+| <img src="https://api.iconify.design/lucide:shield-alert.svg?color=white" width="16" /> [**PHP2Shell-Lab**](https://github.com/NewbieMt/php2shell-header-amplification-poc)   | Dockerized Apache + PHP 8.5.11 security research lab and header amplification PoC with GDB tooling. | Python, Docker, PHP, GDB   |
 ## <img src="https://api.iconify.design/lucide:wrench.svg?color=white" width="25" /> Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
