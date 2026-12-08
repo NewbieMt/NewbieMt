@@ -1,5 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Mai%20Anh%20Tu%E1%BA%A5n&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Backend%20Developer%20and%20DevOps%20Engineer&descSize=18&descAlignY=55&textBg=false"/>
-
+<img src="./banner.svg" width="100%" alt="Mai Anh Tuấn Banner" />
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=NewbieMt">
   </a>
