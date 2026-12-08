@@ -1,0 +1,169 @@
+<svg width="850" height="230" viewBox="0 0 850 230" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow-cyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00f3ff" fill-opacity="0.06" />
+    </pattern>
+
+    <clipPath id="cyber-frame">
+      <polygon points="20,4 846,4 846,206 830,226 4,226 4,24" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .bg { fill: #05080f; }
+    .frame-border { fill: none; stroke: #00f3ff; stroke-width: 1.5; opacity: 0.7; }
+    .accent-pink { fill: #ff0055; }
+
+    .matrix-text {
+      font: 600 12px monospace;
+      fill: #00ff41;
+      opacity: 0.18;
+      letter-spacing: 3px;
+    }
+    .matrix-col {
+      animation: matrix-fall linear infinite;
+    }
+    @keyframes matrix-fall {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(260px); }
+    }
+
+    .name-base { font: 900 38px 'Segoe UI', Impact, sans-serif; fill: #ffffff; letter-spacing: 3px; }
+    .name-cyan {
+      font: 900 38px 'Segoe UI', Impact, sans-serif;
+      fill: #00f3ff;
+      letter-spacing: 3px;
+      opacity: 0.85;
+      animation: glitch-cyan 2.8s infinite;
+    }
+    .name-pink {
+      font: 900 38px 'Segoe UI', Impact, sans-serif;
+      fill: #ff0055;
+      letter-spacing: 3px;
+      opacity: 0.85;
+      animation: glitch-pink 2.8s infinite;
+    }
+
+    @keyframes glitch-cyan {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+      90% { transform: translate(-4px, -2px); opacity: 0.9; }
+      92% { transform: translate(3px, 1px); opacity: 0.8; }
+      94% { transform: translate(-3px, 2px); opacity: 0.9; }
+      96% { transform: translate(2px, -1px); opacity: 0.7; }
+      98% { transform: translate(0, 0); opacity: 0; }
+    }
+
+    @keyframes glitch-pink {
+      0%, 88%, 100% { transform: translate(0, 0); opacity: 0; }
+      90% { transform: translate(4px, 2px); opacity: 0.9; }
+      92% { transform: translate(-3px, -1px); opacity: 0.8; }
+      94% { transform: translate(3px, -2px); opacity: 0.9; }
+      96% { transform: translate(-2px, 1px); opacity: 0.7; }
+      98% { transform: translate(0, 0); opacity: 0; }
+    }
+
+    .tag { font: 700 11px monospace; fill: #ff0055; letter-spacing: 2px; }
+    .role { font: 600 14px monospace; fill: #00f3ff; letter-spacing: 1px; }
+    .cmd { font: 500 13px monospace; fill: #8b949e; }
+    .stat-head { font: 700 12px monospace; fill: #00f3ff; letter-spacing: 1.5px; }
+    .stat-k { font: 600 12px monospace; fill: #ff0055; }
+    .stat-v { font: 500 12px monospace; fill: #e6edf3; }
+
+    .blink { animation: blinker 0.9s steps(2, start) infinite; }
+    .pulse { animation: pulser 1.8s ease-in-out infinite; }
+    @keyframes blinker { to { visibility: hidden; } }
+    @keyframes pulser { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  <g clip-path="url(#cyber-frame)">
+    <rect width="850" height="230" class="bg" />
+
+    
+    <g class="matrix-col" style="animation-duration: 7s; animation-delay: 0s;">
+      <text x="30" y="0" class="matrix-text">0x7F 1011 A4 00 9C 1101 FF 0x1A</text>
+      <text x="30" y="-260" class="matrix-text">0x7F 1011 A4 00 9C 1101 FF 0x1A</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 11s; animation-delay: -3s;">
+      <text x="110" y="0" class="matrix-text">1100 0x4E 01 B2 0x99 1010 3F 00</text>
+      <text x="110" y="-260" class="matrix-text">1100 0x4E 01 B2 0x99 1010 3F 00</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 8.5s; animation-delay: -5s;">
+      <text x="210" y="0" class="matrix-text">0x00 0110 C8 11 0xDE AD BE EF</text>
+      <text x="210" y="-260" class="matrix-text">0x00 0110 C8 11 0xDE AD BE EF</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 13s; animation-delay: -2s;">
+      <text x="320" y="0" class="matrix-text">1010 0xFA 00 11 7B 0x2C 0101 8E</text>
+      <text x="320" y="-260" class="matrix-text">1010 0xFA 00 11 7B 0x2C 0101 8E</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 9s; animation-delay: -6s;">
+      <text x="440" y="0" class="matrix-text">0x11 1110 4A 0x80 01 9F 1001 C1</text>
+      <text x="440" y="-260" class="matrix-text">0x11 1110 4A 0x80 01 9F 1001 C1</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 10s; animation-delay: -1s;">
+      <text x="560" y="0" class="matrix-text">0101 0xB4 11 00 2E 0xFF 1011 5D</text>
+      <text x="560" y="-260" class="matrix-text">0101 0xB4 11 00 2E 0xFF 1011 5D</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 7.5s; animation-delay: -4s;">
+      <text x="680" y="0" class="matrix-text">0x3C 1001 E7 01 0x66 1100 8A 00</text>
+      <text x="680" y="-260" class="matrix-text">0x3C 1001 E7 01 0x66 1100 8A 00</text>
+    </g>
+    <g class="matrix-col" style="animation-duration: 12s; animation-delay: -7s;">
+      <text x="790" y="0" class="matrix-text">1110 0x0A 01 10 9B 0x44 0011 F2</text>
+      <text x="790" y="-260" class="matrix-text">1110 0x0A 01 10 9B 0x44 0011 F2</text>
+    </g>
+
+    
+    <rect width="850" height="230" fill="url(#scanlines)" />
+
+    
+    <polygon points="520,24 826,24 826,192 812,206 520,206" fill="#090f1c" fill-opacity="0.82" stroke="#00f3ff" stroke-opacity="0.35" stroke-width="1" />
+  </g>
+
+  
+  <polygon points="20,4 846,4 846,206 830,226 4,226 4,24" class="frame-border" />
+  <polyline points="4,45 4,24 20,4 65,4" fill="none" stroke="#ff0055" stroke-width="3" />
+  <polyline points="785,226 830,226 846,206 846,180" fill="none" stroke="#ff0055" stroke-width="3" />
+  <rect x="28" y="24" width="6" height="14" class="accent-pink" />
+  <text x="42" y="35" class="tag">SYS.IDENTITY // NEWBIEMT</text>
+
+  
+  <g transform="translate(28, 108)">
+    <text x="0" y="0" class="name-cyan">MAI ANH TUẤN</text>
+    <text x="0" y="0" class="name-pink">MAI ANH TUẤN</text>
+    <text x="0" y="0" class="name-base" filter="url(#glow-cyan)">MAI ANH TUẤN</text>
+  </g>
+
+  <line x1="28" y1="124" x2="460" y2="124" stroke="#ff0055" stroke-width="2" />
+  <line x1="468" y1="124" x2="495" y2="124" stroke="#00f3ff" stroke-width="2" />
+
+  <text x="28" y="152" class="role">&gt; BACKEND_DEV // DEVOPS_ENGINEER</text>
+  <text x="28" y="185" class="cmd">newbiemt@dev:~$ <tspan fill="#00ff41">./automate_everything.sh</tspan><tspan class="blink" fill="#00f3ff"> ▌</tspan></text>
+
+  
+  <circle cx="542" cy="48" r="5" fill="#00ff41" class="pulse" />
+  <text x="556" y="52" class="stat-head">DEV_PROFILE [READY]</text>
+  <line x1="534" y1="64" x2="812" y2="64" stroke="#00f3ff" stroke-opacity="0.3" stroke-width="1" />
+
+  <text x="536" y="92" class="stat-k">BASE    ::</text>
+  <text x="615" y="92" class="stat-v">Ho Chi Minh City, VN</text>
+
+  <text x="536" y="118" class="stat-k">FOCUS   ::</text>
+  <text x="615" y="118" class="stat-v">Backend &amp; CI/CD</text>
+
+  <text x="536" y="144" class="stat-k">INFRA   ::</text>
+  <text x="615" y="144" class="stat-v">Docker • K8s • Cloud</text>
+
+  <text x="536" y="170" class="stat-k">SEC_LAB ::</text>
+  <text x="615" y="170" class="stat-v">Research &amp; PoC</text>
+
+  <text x="536" y="196" class="stat-k">MOTTO   ::</text>
+  <text x="615" y="196" class="stat-v" fill="#00ff41">Automate Everything</text>
+</svg>
