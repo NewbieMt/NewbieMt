@@ -5,21 +5,22 @@
   </a>
 </p>
 
-## <img src="https://api.iconify.design/lucide:user.svg?color=white" width="25" /> About Me
+## <img src="https://img.icons8.com/ios/50/ffffff/user--v1.png" width="25" /> About Me
 
-- <img src="https://api.iconify.design/lucide:hand.svg?color=white" width="16" /> Hi, I'm **Mai Anh Tuấn**, a **Backend Developer & DevOps Engineer** based in Ho Chi Minh City, Vietnam.
-- <img src="https://api.iconify.design/lucide:graduation-cap.svg?color=white" width="16" /> I'm currently studying Information Technology at **UTH**.
-- <img src="https://api.iconify.design/lucide:rocket.svg?color=white" width="16" /> My core focus is building robust backend systems and automating deployment workflows (CI/CD, Cloud Infrastructure).
-- <img src="https://api.iconify.design/lucide:server.svg?color=white" width="16" /> I have hands-on experience managing containers on AWS and VPS, and I’m always eager to learn new tech to level up product performance.
-- <img src="https://api.iconify.design/lucide:lightbulb.svg?color=white" width="16" /> **Philosophy:** _"Automate everything possible. If you have to do it manually a second time, write a script."_
+- <img src="https://img.icons8.com/ios/50/ffffff/hand.png" width="16" /> Hi, I'm **Mai Anh Tuấn**, a **Backend Developer & DevOps Engineer** based in Ho Chi Minh City, Vietnam.
+- <img src="https://img.icons8.com/ios/50/ffffff/graduation-cap.png" width="16" /> I'm currently studying Information Technology at **UTH**.
+- <img src="https://img.icons8.com/ios/50/ffffff/rocket--v1.png" width="16" /> My core focus is building robust backend systems and automating deployment workflows (CI/CD, Cloud Infrastructure).
+- <img src="https://img.icons8.com/ios/50/ffffff/server.png" width="16" /> I have hands-on experience managing containers on AWS and VPS, and I’m always eager to learn new tech to level up product performance.
+- <img src="https://img.icons8.com/ios/50/ffffff/idea.png" width="16" /> **Philosophy:** _"Automate everything possible. If you have to do it manually a second time, write a script."_
 
-## <img src="https://api.iconify.design/lucide:briefcase.svg?color=white" width="25" /> Featured Projects
+## <img src="https://img.icons8.com/ios/50/ffffff/briefcase.png" width="25" /> Featured Projects
 
 | Project                                                                                                                                                                     | Description                                                                                         | Tech Stack                 |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | -------------------------- |
-| <img src="https://api.iconify.design/lucide:smartphone.svg?color=white" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git)                          | Mobile app to control and monitor VPS remotely via RESTful API.                                     | Flutter, Dart, Node.js     |
-| <img src="https://api.iconify.design/lucide:shield-alert.svg?color=white" width="16" /> [**PHP2Shell-Lab**](https://github.com/NewbieMt/php2shell-header-amplification-poc)   | Dockerized Apache + PHP 8.5.11 security research lab and header amplification PoC with GDB tooling. | Python, Docker, PHP, GDB   |
-## <img src="https://api.iconify.design/lucide:wrench.svg?color=white" width="25" /> Languages & Tools
+| <img src="https://img.icons8.com/ios/50/ffffff/smartphone.png" width="16" /> [**VPSManager**](https://github.com/NewbieMt/VPSManager.git)                                   | Mobile app to control and monitor VPS remotely via RESTful API.                                     | Flutter, Dart, Node.js     |
+| <img src="https://img.icons8.com/ios/50/ffffff/shield.png" width="16" /> [**PHP2Shell-Lab**](https://github.com/NewbieMt/php2shell-header-amplification-poc)                | Dockerized Apache + PHP 8.5.11 security research lab and header amplification PoC with GDB tooling. | Python, Docker, PHP, GDB   |
+
+## <img src="https://img.icons8.com/ios/50/ffffff/wrench--v1.png" width="25" /> Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
 <p align="center">
@@ -82,7 +83,7 @@
   </a>
 </p>
 
-## <img src="https://api.iconify.design/lucide:link.svg?color=white" width="25" /> Connect with Me
+## <img src="https://img.icons8.com/ios/50/ffffff/link--v1.png" width="25" /> Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anh-tu%E1%BA%A5n-mai-68764b27b/"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="Mai Anh Tuấn's LinkedIn"/></a>&nbsp;
@@ -90,4 +91,3 @@
   <a href="https://newbiemt.id.vn/portfolio/"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>&nbsp;
   <a href="https://wa.me/840348437337"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
-
